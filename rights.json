@@ -1,0 +1,10 @@
+{
+  "schema": "mosa.rights.v1",
+  "searched": "Read the clone of https://git.patch.gg/blendi/manhattan.git: LICENSE (MIT, Copyright (c) 2026 Blendi), NOTICES.md, ASSET_NOTICES.json, THREE-LICENSE.txt, credits.html. Searched the files for film, comic and game studio names and their character names: none. The maker's post of 28 Dec 2026 on X was read for where the game comes from. 'Midtown Swing' is a plain description of the place and the move.",
+  "mine": "The phone version: its own small renderer, painted facade, street and sign textures, touch controls, camera, and the recoloured body (near-black with warm yellow gloves, boots and visor).",
+  "others": [
+    { "what": "Manhattan: swing solver, anchor picking, collision, pose and body code, city data packing, and the six advertising pictures (times-campaigns.webp, project-owned art)", "by": "Blendi", "license": "MIT", "from": "https://git.patch.gg/blendi/manhattan.git" },
+    { "what": "three.js r160", "by": "three.js authors", "license": "MIT", "from": "https://github.com/mrdoob/three.js" },
+    { "what": "Building footprints, heights, materials, streets, trees and terrain (simplified)", "by": "City of New York (NYC Open Data) and New York State ITS; OpenStreetMap contributors for a few placement references", "license": "other", "terms": "NYC Open Data and state survey data, free to reuse with source credit and no endorsement implied (see NOTICES.md); OpenStreetMap observations under ODbL with the credit © OpenStreetMap contributors.", "from": "https://opendata.cityofnewyork.us" }
+  ]
+}

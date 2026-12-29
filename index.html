@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<title>Midtown Swing</title><link rel="icon" href="data:,">
+<style>
+html,body{margin:0;padding:0;background:#9fbbd4;overflow:hidden;height:100%;touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
+canvas{display:block;position:fixed;inset:0;width:100%;height:100%;touch-action:none}
+#hint{position:fixed;left:50%;bottom:calc(28px + env(safe-area-inset-bottom));transform:translateX(-50%);white-space:nowrap;font:600 15px -apple-system,Helvetica,Arial,sans-serif;color:#fff;background:#0009;border-radius:20px;padding:9px 16px;pointer-events:none}
+#credit{position:fixed;left:0;right:0;text-align:center;bottom:calc(10px + env(safe-area-inset-bottom));font:9px -apple-system,Helvetica,Arial,sans-serif;color:#fff9;text-shadow:0 1px 2px #000a;pointer-events:none}
+</style></head><body>
+<canvas id="c"></canvas>
+<div id="hint">Hold to swing · drag to steer</div>
+<div id="credit">Based on Manhattan by Blendi (MIT)</div>
+<script>window.isSwing=true</script>
+<script src="lib/three.js"></script>
+<script src="swing/physics.js"></script>
+<script src="swing/city.js"></script>
+<script src="swing/hit.js"></script>
+<script src="swing/aim.js"></script>
+<script src="swing/body.js"></script>
+<script src="swing/hang.js"></script>
+<script src="swing/flight.js"></script>
+<script src="swing/stride.js"></script>
+<script src="swing/wallpose.js"></script>
+<script src="swing/mantle.js"></script>
+<script src="swing/pose.js"></script>
+<script src="world.js"></script>
+<script src="main.js"></script>
+</body></html>
