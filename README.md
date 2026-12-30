@@ -1,5 +1,7 @@
 # Midtown Swing
 
+![Swinging through Midtown](preview.gif)
+
 A phone version of the swinging from **Manhattan** by Blendi: Midtown only, from Times Square up to the south edge of Central Park. three.js, no build step.
 
 ## Play it on a phone
